@@ -117,3 +117,21 @@ Overlay содержит:
 - Этот пакет не патчит оригинальный upstream-проект на месте
 - Это внешний adapter / overlay-подход
 - Виртуальное окружение пакета находится в `upstream_hid_bundle/venv`
+
+## Поддержка проекта
+
+Если проект оказался полезным, можно поддержать его развитие донатом:
+
+TON Wallet:
+
+`UQAnWldcIWfwKUmnJN5kMqW5VY6SuVwTtrnRpDEE_rilh8Qj`
+
+Bitcoin (BTC):
+
+`bc1qelwv8jm2j9pughk5rte0fap2gzvyhtgzwglutf`
+
+Ethereum (ETH):
+
+`0x6Ab5F41A4eF61E6F7517f4D89f759c94500e66e1`
+
+Каждый донат помогает поддерживать проект и мотивирует развивать его дальше. Спасибо!
