@@ -1,0 +1,8 @@
+name: Terminal-smartmonitor
+source_theme: res/themes/Terminal/theme.yaml
+source_ui: res/smartmonitor/themes/Terminal-smartmonitor/source/Terminal-smartmonitor.ui
+source_project: res/smartmonitor/themes/Terminal-smartmonitor/source
+compiled_at: '2026-04-23T13:06:01.428870+00:00'
+compiler: classic_theme_to_imgdat
+size: 477921
+sha256: 8d63b2e761e323f31ecfb2b842e9f59f97018208989d3591ad9d2025ffded92c

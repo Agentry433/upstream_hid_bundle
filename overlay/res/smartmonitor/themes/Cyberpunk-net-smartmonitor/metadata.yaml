@@ -1,0 +1,7 @@
+name: Cyberpunk-net-smartmonitor
+source_theme: res/themes/Cyberpunk-net/theme.yaml
+source_ui: res/smartmonitor/projects/classic-converted/Cyberpunk-net-smartmonitor/Cyberpunk-net-smartmonitor.ui
+compiled_at: '2026-04-18T14:36:04.975341+00:00'
+compiler: classic_theme_to_imgdat
+size: 520503
+sha256: 1537c816ed9eecc3e07ae03291088acc7bc718e58d2760e46d9958494465bbdb

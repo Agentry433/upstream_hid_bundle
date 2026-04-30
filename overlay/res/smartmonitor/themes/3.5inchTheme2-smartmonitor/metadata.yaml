@@ -1,0 +1,7 @@
+name: 3.5inchTheme2-smartmonitor
+source_theme: res/themes/3.5inchTheme2/theme.yaml
+source_ui: res/smartmonitor/projects/classic-converted/3.5inchTheme2-smartmonitor/3.5inchTheme2-smartmonitor.ui
+compiled_at: '2026-04-18T14:30:59.584745+00:00'
+compiler: classic_theme_to_imgdat
+size: 491363
+sha256: 23ac7ea01f52abc9913175b7398f183369ef0c64db9c6eb20ab44e4c445b4c37

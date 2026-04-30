@@ -1,0 +1,7 @@
+name: Fallout-smartmonitor
+source_theme: res/themes/3.5inchTheme2/Fallout/theme.yaml
+source_ui: res/smartmonitor/projects/classic-converted/Fallout-smartmonitor/Fallout-smartmonitor.ui
+compiled_at: '2026-04-18T14:54:30.599336+00:00'
+compiler: classic_theme_to_imgdat
+size: 515737
+sha256: 514fb12491df1d65f55470035ba1ef5aca0bd7f58bf30473649bdd15b9c3c62e

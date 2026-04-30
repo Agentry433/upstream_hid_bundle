@@ -1,0 +1,7 @@
+name: rog03-compiled-recheck
+source_vendor_theme: theme_ROG03
+source_ui: /tmp/smartmonitor_unpacked/app/themefor3.5/theme_ROG03/ROG03.ui
+compiled_at: '2026-04-14T15:33:25.790547+00:00'
+compiler: experimental_ui_to_imgdat
+size: 338513
+sha256: cf9356e19d5f70cde7a882b38dfb11726d97edaf81eefad3341c4092dcd9c770

@@ -1,0 +1,7 @@
+name: MJP-smartmonitor
+source_theme: res/themes/3.5inchTheme2/MJP/theme.yaml
+source_ui: res/smartmonitor/projects/classic-converted/MJP-smartmonitor/MJP-smartmonitor.ui
+compiled_at: '2026-04-18T14:55:48.446421+00:00'
+compiler: classic_theme_to_imgdat
+size: 523190
+sha256: 08dc6dc15538bdb3c62ded7aa57197c3b8dc624b29d8ae5a90d2a282071116e5
