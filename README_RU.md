@@ -12,8 +12,6 @@
   - adapter, который строит временное объединённое runtime-дерево из:
     - оригинального upstream-проекта
     - HID overlay из этого пакета
-- `overlay/smartmonitor_hid_lib/`
-  - отдельный прототип библиотеки для SmartMonitor HID transport/runtime
 
 ## Порядок действий для конечного пользователя
 
@@ -113,12 +111,9 @@ Overlay содержит:
 - `res/smartmonitor/`
 - `res/themes/*.dat`
 - `upstream_hid_adapter/`
-- `smartmonitor_hid_lib/`
 
 ## Примечания
 
 - Этот пакет не патчит оригинальный upstream-проект на месте
 - Это внешний adapter / overlay-подход
-- Папка `smartmonitor_hid_lib` включена как прототип для более чистой будущей
-  standalone-интеграции
 - Виртуальное окружение пакета находится в `upstream_hid_bundle/venv`

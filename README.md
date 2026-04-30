@@ -12,8 +12,6 @@ place.
   - adapter that builds a temporary merged runtime tree from:
     - the original upstream project
     - the HID overlay in this bundle
-- `overlay/smartmonitor_hid_lib/`
-  - standalone prototype library for the SmartMonitor HID transport/runtime
 
 ## End User Steps
 
@@ -115,12 +113,9 @@ The overlay contains:
 - `res/smartmonitor/`
 - `res/themes/*.dat`
 - `upstream_hid_adapter/`
-- `smartmonitor_hid_lib/`
 
 ## Notes
 
 - This bundle does not patch the original upstream project in place
 - It is an external adapter / overlay solution
-- The `smartmonitor_hid_lib` folder is included as a prototype for a future
-  cleaner standalone integration path
 - The bundle virtual environment is local to `upstream_hid_bundle/venv`
